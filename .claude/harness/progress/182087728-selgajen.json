@@ -1,0 +1,23 @@
+{
+  "student": "182087728-selgajen",
+  "unlocks": [
+    {
+      "task": "FR005",
+      "at": "2026-12-04T18:19:29.170Z",
+      "route": "written",
+      "branch": "FR005-rock-paper-scissors",
+      "commits": [
+        "b2b98d89469bcc9b0517ce238baf07574ae29028"
+      ]
+    },
+    {
+      "task": "FR008",
+      "at": "2026-12-04T18:19:29.264Z",
+      "route": "written",
+      "branch": "FR005-rock-paper-scissors",
+      "commits": [
+        "b2b98d89469bcc9b0517ce238baf07574ae29028"
+      ]
+    }
+  ]
+}
