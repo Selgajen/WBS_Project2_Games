@@ -31,7 +31,7 @@ else if ((playerMove === "rock" && computerMove === "scissors") || (playerMove =
     console.log("You win!");
 }
 
-else {console.log("Computer Wins!") }
+else {console.log("Computer wins!") }
 //
 // node scripts/rockPaperScissors.js rock
 // # You chose rock. Computer chose scissors. You win!
